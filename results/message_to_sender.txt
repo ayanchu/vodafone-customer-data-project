@@ -1,0 +1,17 @@
+Hello,
+
+Thank you for your file. We checked 60 rows and found 8 problems, so we cannot upload it yet.
+
+- Row 3, column customerID: duplicate value
+- Row 4, column customerID: duplicate value
+- Row 7, column tenure: number is negative
+- Row 10, column MonthlyCharges: '29,85' is not a number (use a dot, not a comma)
+- Row 13, column Contract: 'Monthly' is not allowed, use one of ['Month-to-month', 'One year', 'Two year']
+- Row 16, column PhoneService: 'Y' is not allowed, use one of ['Yes', 'No']
+- Row 19, column Churn: empty value
+- Row 22, column gender: 'male' is not allowed, use one of ['Male', 'Female']
+
+In the attached file the wrong cells are red. Please fix them and send the file again.
+
+Best regards,
+Operations Team
